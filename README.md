@@ -1,12 +1,13 @@
 <p align="center">
-  <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/c9dc2057-1c6b-43ed-8eb3-dac5e4c731e4" />
+  <img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/c2cc5fb7-a56e-4a9d-9648-8bf54a1f991e" />
 </p> <br> 
+
 
 
 # Hi, I'm N3k0sint 👋
 ### 🛡️ Cybersecurity Student | OSINT Analyst | Cyber Threat Intelligence and Digital Forensics Enthusiast
 
-I am a Second Year Computer Systems Security student documenting my journey into Cyber Defense, Osint, CTI and Digital Forensics.
+I am a Computer Systems Security student documenting my journey into Cyber Defense, Osint, CTI and Digital Forensics.
 
 ### 💻 Tech Stack
 <p align="left">
