@@ -1,6 +1,8 @@
 <p align="center">
-  <img width="1344" height="756" alt="cyber-banner" src="https://github.com/user-attachments/assets/52990424-5ed1-4496-81d3-00499f60d7d5" />
+  <img width="960" height="540" alt="cyber-banner" src="https://github.com/user-attachments/assets/4c591d24-e54a-47ab-875b-21dbb8a4ad72" />
 </p>
+
+
 
 # Hi, I'm N3k0sint
 
